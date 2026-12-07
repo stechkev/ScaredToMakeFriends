@@ -85,6 +85,8 @@
 	align-items: center;
 	display: inline-flex;
 	justify-content: center;
+	position: relative;
+	z-index: 1; /* sit in front of the center line (#header:before) */
 }
 
 	#header .logo img {

@@ -2,10 +2,10 @@
 
     <style type="text/css"><![CDATA[
 		line { stroke-width: 2px; }
-		line.upper { stroke: rgba(224,224,224,0.75); }
-		line.lower { stroke: rgba(224,224,224,0.75); }
-		polygon.one { fill: #f8f8f8; }
-		polygon.two { fill: #ffffff; }
+		line.upper { stroke: rgba(74,74,107,0.75); }
+		line.lower { stroke: rgba(74,74,107,0.75); }
+		polygon.one { fill: #22223a; }
+		polygon.two { fill: #1a1a2e; }
     ]]></style>	
     
 	<!-- Backgrounds -->

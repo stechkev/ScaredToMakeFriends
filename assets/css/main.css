@@ -87,7 +87,7 @@ input, select, textarea {
 	}
 
 	body {
-		background: #ffffff;
+		background: #1a1a2e;
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
@@ -102,7 +102,7 @@ input, select, textarea {
 		}
 
 	body, input, select, textarea {
-		color: #6e6e6e;
+		color: #8b8ba8;
 		font-family: 'Source Sans Pro', sans-serif;
 		font-size: 16pt;
 		font-weight: 400;
@@ -115,7 +115,7 @@ input, select, textarea {
 		-ms-transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		border-bottom: dotted 1px;
-		color: #4eb980;
+		color: #c9c9dc;
 		text-decoration: none;
 	}
 
@@ -125,7 +125,7 @@ input, select, textarea {
 
 	strong, b {
 		font-weight: 600;
-		color: #5b5b5b;
+		color: #c9c9dc;
 	}
 
 	em, i {
@@ -137,7 +137,7 @@ input, select, textarea {
 	}
 
 	h1, h2, h3, h4, h5, h6 {
-		color: #5b5b5b;
+		color: #c9c9dc;
 		font-weight: 700;
 		letter-spacing: 0.125em;
 		line-height: 1.75em;
@@ -173,12 +173,12 @@ input, select, textarea {
 
 	hr {
 		border: 0;
-		border-top: solid 1px rgba(224, 224, 224, 0.75);
+		border-top: solid 1px rgba(74, 74, 107, 0.75);
 		margin-bottom: 1.5em;
 	}
 
 	blockquote {
-		border-left: solid 0.5em rgba(224, 224, 224, 0.75);
+		border-left: solid 0.5em rgba(74, 74, 107, 0.75);
 		font-style: italic;
 		padding: 1em 0 1em 2em;
 	}
@@ -1969,14 +1969,14 @@ input, select, textarea {
 		header p {
 			position: relative;
 			top: -1em;
-			color: #888888;
+			color: #8b8ba8;
 			text-transform: uppercase;
 			letter-spacing: 0.075em;
 		}
 
 		header.major {
 			border-bottom-width: 1px;
-			border-color: rgba(224, 224, 224, 0.75);
+			border-color: rgba(74, 74, 107, 0.75);
 			border-style: solid;
 			border-top-width: 1px;
 			margin-bottom: 6em;
@@ -1985,7 +1985,7 @@ input, select, textarea {
 		}
 
 			header.major:before, header.major:after {
-				background: rgba(224, 224, 224, 0.75);
+				background: rgba(74, 74, 107, 0.75);
 				content: '';
 				display: block;
 				height: 1px;
@@ -2012,7 +2012,7 @@ input, select, textarea {
 				padding: 1.5em 1.5em 0 1.5em;
 				font-size: 1.5em;
 				line-height: 1.75em;
-				border-top: solid 1px rgba(224, 224, 224, 0.75);
+				border-top: solid 1px rgba(74, 74, 107, 0.75);
 				display: inline-block;
 			}
 
@@ -2036,7 +2036,7 @@ input, select, textarea {
 
 		footer.major {
 			border-bottom-width: 1px;
-			border-color: rgba(224, 224, 224, 0.75);
+			border-color: rgba(74, 74, 107, 0.75);
 			border-style: solid;
 			border-top-width: 1px;
 			margin-top: 6em;
@@ -2045,7 +2045,7 @@ input, select, textarea {
 		}
 
 			footer.major:before, footer.major:after {
-				background: rgba(224, 224, 224, 0.75);
+				background: rgba(74, 74, 107, 0.75);
 				content: '';
 				display: block;
 				height: 1px;
@@ -2066,7 +2066,7 @@ input, select, textarea {
 
 	label {
 		display: block;
-		color: #5b5b5b;
+		color: #c9c9dc;
 		font-size: 0.8em;
 		font-weight: 700;
 		letter-spacing: 0.125em;
@@ -2091,7 +2091,7 @@ input, select, textarea {
 		background: none;
 		border-radius: 4px;
 		border: 0;
-		border: solid 1px rgba(224, 224, 224, 0.75);
+		border: solid 1px rgba(74, 74, 107, 0.75);
 		color: inherit;
 		display: block;
 		outline: 0;
@@ -2106,8 +2106,8 @@ input, select, textarea {
 		input[type="email"]:focus,
 		select:focus,
 		textarea:focus {
-			background: rgba(224, 224, 224, 0.15);
-			border-color: #4eb980;
+			background: rgba(74, 74, 107, 0.15);
+			border-color: #8b8ba8;
 		}
 
 	input[type="text"],
@@ -2118,7 +2118,7 @@ input, select, textarea {
 	}
 
 	select {
-		background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' preserveAspectRatio='none' viewBox='0 0 40 40'%3E%3Cpath d='M9.4,12.3l10.4,10.4l10.4-10.4c0.2-0.2,0.5-0.4,0.9-0.4c0.3,0,0.6,0.1,0.9,0.4l3.3,3.3c0.2,0.2,0.4,0.5,0.4,0.9 c0,0.4-0.1,0.6-0.4,0.9L20.7,31.9c-0.2,0.2-0.5,0.4-0.9,0.4c-0.3,0-0.6-0.1-0.9-0.4L4.3,17.3c-0.2-0.2-0.4-0.5-0.4-0.9 c0-0.4,0.1-0.6,0.4-0.9l3.3-3.3c0.2-0.2,0.5-0.4,0.9-0.4S9.1,12.1,9.4,12.3z' fill='rgba(224, 224, 224, 0.75)' /%3E%3C/svg%3E");
+		background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' preserveAspectRatio='none' viewBox='0 0 40 40'%3E%3Cpath d='M9.4,12.3l10.4,10.4l10.4-10.4c0.2-0.2,0.5-0.4,0.9-0.4c0.3,0,0.6,0.1,0.9,0.4l3.3,3.3c0.2,0.2,0.4,0.5,0.4,0.9 c0,0.4-0.1,0.6-0.4,0.9L20.7,31.9c-0.2,0.2-0.5,0.4-0.9,0.4c-0.3,0-0.6-0.1-0.9-0.4L4.3,17.3c-0.2-0.2-0.4-0.5-0.4-0.9 c0-0.4,0.1-0.6,0.4-0.9l3.3-3.3c0.2-0.2,0.5-0.4,0.9-0.4S9.1,12.1,9.4,12.3z' fill='rgba(74, 74, 107, 0.75)' /%3E%3C/svg%3E");
 		background-size: 1.25em;
 		background-repeat: no-repeat;
 		background-position: calc(100% - 1em) center;
@@ -2127,8 +2127,8 @@ input, select, textarea {
 	}
 
 		select option {
-			color: #5b5b5b;
-			background: #ffffff;
+			color: #c9c9dc;
+			background: #1a1a2e;
 		}
 
 		select:focus::-ms-value {
@@ -2458,7 +2458,7 @@ input, select, textarea {
 				-ms-transition: background-color 0.2s ease-in-out;
 				transition: background-color 0.2s ease-in-out;
 				border-radius: 100%;
-				border: solid 1px rgba(224, 224, 224, 0.75);
+				border: solid 1px rgba(74, 74, 107, 0.75);
 				display: inline-block;
 				height: 2em;
 				line-height: 2em;
@@ -2467,7 +2467,7 @@ input, select, textarea {
 			}
 
 				ul.icons li a:hover, ul.icons li span:hover {
-					background: rgba(224, 224, 224, 0.15);
+					background: rgba(74, 74, 107, 0.15);
 				}
 
 /* Table */
@@ -2486,11 +2486,11 @@ input, select, textarea {
 		}
 
 			table.default tbody tr {
-				border-bottom: solid 1px rgba(224, 224, 224, 0.75);
+				border-bottom: solid 1px rgba(74, 74, 107, 0.75);
 			}
 
 				table.default tbody tr:nth-child(2n - 1) {
-					background: rgba(224, 224, 224, 0.15);
+					background: rgba(74, 74, 107, 0.15);
 				}
 
 			table.default td {
@@ -2498,7 +2498,7 @@ input, select, textarea {
 			}
 
 			table.default th {
-				color: #5b5b5b;
+				color: #c9c9dc;
 				font-size: 0.8em;
 				font-weight: 700;
 				letter-spacing: 0.125em;
@@ -2509,7 +2509,7 @@ input, select, textarea {
 			}
 
 			table.default thead {
-				border-bottom: solid 1px rgba(224, 224, 224, 0.75);
+				border-bottom: solid 1px rgba(74, 74, 107, 0.75);
 			}
 
 /* Button */
@@ -2526,7 +2526,7 @@ input, select, textarea {
 		-webkit-transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
 		-ms-transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
 		transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
-		background: #544d55;
+		background: #4a4a6b;
 		border-radius: 4px;
 		border: 0;
 		color: #ffffff;
@@ -2547,14 +2547,14 @@ input, select, textarea {
 		input[type="reset"]:hover,
 		input[type="button"]:hover,
 		.button:hover {
-			background: #6e6570;
+			background: #5c5c82;
 		}
 
 		input[type="submit"]:active,
 		input[type="reset"]:active,
 		input[type="button"]:active,
 		.button:active {
-			background: #474148;
+			background: #2d2d4a;
 		}
 
 		input[type="submit"].alt,
@@ -2562,22 +2562,22 @@ input, select, textarea {
 		input[type="button"].alt,
 		.button.alt {
 			background: none;
-			box-shadow: inset 0 0 0 1px rgba(224, 224, 224, 0.75);
-			color: #544d55;
+			box-shadow: inset 0 0 0 1px rgba(74, 74, 107, 0.75);
+			color: #c9c9dc;
 		}
 
 			input[type="submit"].alt:hover,
 			input[type="reset"].alt:hover,
 			input[type="button"].alt:hover,
 			.button.alt:hover {
-				background: rgba(224, 224, 224, 0.15);
+				background: rgba(74, 74, 107, 0.15);
 			}
 
 			input[type="submit"].alt:active,
 			input[type="reset"].alt:active,
 			input[type="button"].alt:active,
 			.button.alt:active {
-				background: rgba(224, 224, 224, 0.35);
+				background: rgba(74, 74, 107, 0.35);
 			}
 
 		input[type="submit"].fit,
@@ -2597,8 +2597,8 @@ input, select, textarea {
 /* Box */
 
 	.box {
-		background: #ffffff;
-		border: solid 1px rgba(224, 224, 224, 0.75);
+		background: #2d2d4a;
+		border: solid 1px rgba(74, 74, 107, 0.75);
 		margin-bottom: 6em;
 		padding: 3.5em;
 	}
@@ -2717,7 +2717,7 @@ input, select, textarea {
 	}
 
 		#header:before, #header:after {
-			background: rgba(224, 224, 224, 0.75);
+			background: rgba(74, 74, 107, 0.75);
 			content: '';
 			left: 50%;
 			position: absolute;
@@ -2743,7 +2743,7 @@ input, select, textarea {
 
 			#header a:hover {
 				border-bottom-color: transparent;
-				color: #4eb980;
+				color: #c9c9dc;
 			}
 
 		#header strong, #header b {
@@ -2758,12 +2758,12 @@ input, select, textarea {
 		#header input[type="reset"],
 		#header input[type="button"],
 		#header .button {
-			background: #ffffff;
-			color: #544d55;
+			background: #c9c9dc;
+			color: #1a1a2e;
 		}
 
 		#header .logo {
-			background: #4eb980;
+			background: #4a4a6b;
 			border-radius: 100%;
 			color: #ffffff;
 			cursor: default;
@@ -2796,7 +2796,7 @@ input, select, textarea {
 
 	#footer {
 		background-attachment: scroll;
-		background-color: #4eb980;
+		background-color: #2d2d4a;
 		background-image: url("images/bottom-3200.svg");
 		background-position: top center;
 		background-repeat: repeat-x;
@@ -2815,7 +2815,7 @@ input, select, textarea {
 	}
 
 		#footer:before {
-			background: rgba(224, 224, 224, 0.75);
+			background: rgba(74, 74, 107, 0.75);
 			content: '';
 			height: calc(460px + 6em);
 			left: 50%;
@@ -2845,16 +2845,16 @@ input, select, textarea {
 		#footer input[type="reset"],
 		#footer input[type="button"],
 		#footer .button {
-			background: #ffffff;
-			box-shadow: inset 0 0 0 1px #ffffff;
-			color: #4eb980;
+			background: #c9c9dc;
+			box-shadow: inset 0 0 0 1px #c9c9dc;
+			color: #1a1a2e;
 		}
 
 			#footer input[type="submit"]:hover,
 			#footer input[type="reset"]:hover,
 			#footer input[type="button"]:hover,
 			#footer .button:hover {
-				background: rgba(224, 224, 224, 0.15);
+				background: rgba(74, 74, 107, 0.15);
 				color: #ffffff;
 			}
 
@@ -2911,7 +2911,7 @@ input, select, textarea {
 	}
 
 		#main:before {
-			background: rgba(224, 224, 224, 0.75);
+			background: rgba(74, 74, 107, 0.75);
 			content: '';
 			height: 100%;
 			left: 50%;
@@ -2923,7 +2923,7 @@ input, select, textarea {
 
 		#main header.major,
 		#main footer.major {
-			background: #ffffff;
+			background: #1a1a2e;
 		}
 
 /* Wide */
@@ -3144,7 +3144,7 @@ input, select, textarea {
 		/* Feature */
 
 			.feature {
-				background: #ffffff;
+				background: #2d2d4a;
 				display: block;
 				height: auto;
 				margin-bottom: 2em;
@@ -3165,7 +3165,7 @@ input, select, textarea {
 				}
 
 				.feature .content {
-					border: solid 1px rgba(224, 224, 224, 0.75);
+					border: solid 1px rgba(74, 74, 107, 0.75);
 					padding: 2em !important;
 					text-align: center;
 					width: 100%;

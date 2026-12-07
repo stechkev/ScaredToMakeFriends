@@ -106,3 +106,255 @@
 		display: inline-block;
 		width: auto;
 	}
+
+/* Accessibility: text on Midnight Masquerade panels.
+   Silverfish (#8b8ba8) on #2d2d4a is 4.0:1, under the 4.5:1 AA minimum; #a2a2bf is ~5.1:1. */
+
+.box p,
+.feature p,
+.box .episode-meta,
+.feature .episode-meta {
+	color: #a2a2bf;
+}
+
+/* Accessibility: episode titles and host names are h2s for a correct outline,
+   but keep the h3 look (sizes mirror main.css's h3 at each breakpoint). */
+
+.feature .content h2,
+.episode-body h2 {
+	font-size: 1.5em;
+	margin-bottom: 0.5em;
+	text-align: inherit;
+}
+
+.episode-body h2 {
+	text-align: left;
+}
+
+@media screen and (max-width: 1680px) {
+	.feature .content h2, .episode-body h2 { font-size: 1.25em; }
+}
+
+@media screen and (max-width: 1280px) {
+	.feature .content h2, .episode-body h2 { font-size: 1.15em; }
+}
+
+@media screen and (max-width: 736px) {
+	.feature .content h2, .episode-body h2 { font-size: 1em; }
+}
+
+/* Site menu (hamburger) */
+
+.site-menu {
+	position: fixed;
+	right: 1em;
+	top: 1em;
+	z-index: 10000;
+}
+
+	.site-menu-toggle {
+		align-items: center;
+		background: rgba(26, 26, 46, 0.85);
+		border: solid 1px rgba(201, 201, 220, 0.35);
+		border-radius: 100%;
+		cursor: pointer;
+		display: flex;
+		flex-direction: column;
+		gap: 5px;
+		height: 3em;
+		justify-content: center;
+		padding: 0;
+		width: 3em;
+	}
+
+		.site-menu-toggle:hover {
+			background: #4a4a6b;
+		}
+
+		.site-menu-toggle:focus-visible {
+			outline: solid 3px #c9c9dc;
+			outline-offset: 2px;
+		}
+
+		.site-menu-toggle .bar {
+			background: #c9c9dc;
+			border-radius: 2px;
+			display: block;
+			height: 2px;
+			transition: transform 0.2s ease, opacity 0.2s ease;
+			width: 1.25em;
+		}
+
+		.site-menu-toggle[aria-expanded="true"] .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+		.site-menu-toggle[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
+		.site-menu-toggle[aria-expanded="true"] .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+	.site-menu-panel {
+		background: #2d2d4a;
+		border: solid 1px rgba(74, 74, 107, 0.75);
+		border-radius: 4px;
+		box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.35);
+		margin-top: 0.5em;
+		min-width: 12em;
+		padding: 0.5em 0;
+		position: absolute;
+		right: 0;
+	}
+
+		.site-menu-panel[hidden] {
+			display: none;
+		}
+
+		.site-menu-panel ul {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+		}
+
+			.site-menu-panel li {
+				padding: 0;
+			}
+
+		.site-menu-panel a {
+			border: 0;
+			color: #c9c9dc;
+			display: block;
+			font-weight: 700;
+			letter-spacing: 0.1em;
+			padding: 0.65em 1.25em;
+			text-align: left;
+			text-decoration: none;
+			text-transform: uppercase;
+		}
+
+			.site-menu-panel a:hover,
+			.site-menu-panel a:focus-visible {
+				background: #4a4a6b;
+				color: #ffffff;
+				outline: none;
+			}
+
+			.site-menu-panel a[aria-current="page"] {
+				box-shadow: inset 3px 0 0 #c9c9dc;
+			}
+
+@media (prefers-reduced-motion: reduce) {
+	.site-menu-toggle .bar { transition: none; }
+}
+
+/* Back to top (all pages) */
+
+.back-to-top {
+	align-items: center;
+	background: #4a4a6b;
+	border: solid 1px rgba(201, 201, 220, 0.35);
+	border-radius: 100%;
+	bottom: 1.25em;
+	box-shadow: 0 0.35em 1em rgba(0, 0, 0, 0.35);
+	color: #ffffff;
+	cursor: pointer;
+	display: flex;
+	height: 3em;
+	justify-content: center;
+	opacity: 0;
+	padding: 0;
+	pointer-events: none;
+	position: fixed;
+	right: 1.25em;
+	transform: translateY(0.5em);
+	transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+	visibility: hidden;
+	width: 3em;
+	z-index: 9999;
+}
+
+	.back-to-top.is-visible {
+		opacity: 1;
+		pointer-events: auto;
+		transform: none;
+		visibility: visible;
+	}
+
+	.back-to-top:hover {
+		background: #5c5c82;
+	}
+
+	.back-to-top:focus-visible {
+		outline: solid 3px #c9c9dc;
+		outline-offset: 2px;
+	}
+
+	.back-to-top svg {
+		height: 1.1em;
+		width: 1.1em;
+	}
+
+#header h1:focus {
+	outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.back-to-top { transition: none; }
+}
+
+/* Header: palette background instead of the template photo.
+   Keeps the divider SVG; drops images/header.jpg and the brown overlay.png texture. */
+
+#header {
+	background-color: #1a1a2e;
+	background-image: url("images/top-3200.svg");
+}
+
+@media screen and (max-width: 1280px) {
+	#header { background-image: url("images/top-1600.svg"); }
+}
+
+@media screen and (max-width: 736px) {
+	#header { background-image: url("images/top-1280.svg"); }
+}
+
+/* Header text, all from the palette (contrast on Dark Knight #1a1a2e):
+   title + subtitle Silverfish 5.2:1, show name Winter's Fury 10.2:1. */
+
+#header h1 {
+	color: #8b8ba8;
+}
+
+#header .podcast-name {
+	color: #c9c9dc;
+}
+
+#header p {
+	color: #8b8ba8;
+}
+
+/* Section colors: header + footer Dark Knight, middle section Midnight Masquerade.
+   Panels inside the middle flip to Dark Knight so they still stand apart.
+   The divider SVGs in assets/css/images/ use #2d2d4a for the middle and #24243c for the band. */
+
+body {
+	background: #2d2d4a;
+}
+
+#footer {
+	background-color: #1a1a2e;
+}
+
+#main header.major,
+#main footer.major {
+	background: #2d2d4a;
+}
+
+.box {
+	background: #1a1a2e;
+}
+
+	.box.alt {
+		background: none;
+	}
+
+@media screen and (max-width: 736px) {
+	.feature {
+		background: #1a1a2e;
+	}
+}

@@ -83,12 +83,14 @@
 
 			var body = el('div', 'episode-body');
 			body.appendChild(el('p', 'episode-meta', meta(ep)));
-			body.appendChild(el('h3', null, ep.title));
+			body.appendChild(el('h2', null, ep.title));
 			body.appendChild(el('p', 'episode-summary', ep.summary));
 			if (ep.audio) {
 				var audio = el('audio');
 				audio.controls = true;
 				audio.preload = 'none';
+				// Name each player after its episode so screen readers don't hear "audio" 16 times.
+				audio.setAttribute('aria-label', 'Listen to ' + (ep.title || 'this episode'));
 				audio.src = ep.audio;
 				body.appendChild(audio);
 			}

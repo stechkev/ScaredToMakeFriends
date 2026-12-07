@@ -4,8 +4,8 @@
 		line { stroke-width: 1px; }
 		line.upper { stroke: rgba(74,74,107,0.15); }
 		line.lower { stroke: rgba(74,74,107,0.75); }
-		polygon.one { fill: #22223a; }
-		polygon.two { fill: #1a1a2e; }
+		polygon.one { fill: #24243c; }
+		polygon.two { fill: #2d2d4a; }
     ]]></style>	
 
 	<!-- Backgrounds -->

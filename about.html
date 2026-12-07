@@ -4,11 +4,11 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>Meet the Hosts | Scared to be Friends</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" href="images/ghost.svg" type="image/svg+xml" />
 		<link rel="icon" href="images/ghost-180.png" type="image/png" sizes="180x180" />
 		<link rel="apple-touch-icon" href="images/ghost-180.png" />
@@ -17,6 +17,22 @@
 	</head>
 	<body class="is-preload">
 
+		<!-- Site menu -->
+			<nav class="site-menu" aria-label="Site">
+				<button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-panel" aria-label="Open menu">
+					<span class="bar" aria-hidden="true"></span>
+					<span class="bar" aria-hidden="true"></span>
+					<span class="bar" aria-hidden="true"></span>
+				</button>
+				<div class="site-menu-panel" id="site-menu-panel" hidden>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="episodes.html">Episodes</a></li>
+						<li><a href="about.html">Meet the hosts</a></li>
+					</ul>
+				</div>
+			</nav>
+
 		<!-- Header -->
 			<div id="header">
 				<span class="logo"><img src="images/ghost.svg" alt="" /></span>
@@ -24,27 +40,27 @@
 			</div>
 
 		<!-- Main -->
-			<div id="main">
+			<div id="main" role="main">
 
 				<div class="box alt container">
 					<section class="feature left">
 						<span class="image"><img src="images/pic01.jpg" alt="Photo of Host 1" /></span>
 						<div class="content">
-							<h3>Host 1</h3>
+							<h2>Host 1</h2>
 							<p>Placeholder bio. A couple of sentences about who they are, the movie they'll defend to the death, and the one everyone else loves that they can't stand.</p>
 						</div>
 					</section>
 					<section class="feature right">
 						<span class="image"><img src="images/pic02.jpg" alt="Photo of Host 2" /></span>
 						<div class="content">
-							<h3>Host 2</h3>
+							<h2>Host 2</h2>
 							<p>Placeholder bio. A couple of sentences about who they are, the movie they'll defend to the death, and the one everyone else loves that they can't stand.</p>
 						</div>
 					</section>
 					<section class="feature left">
 						<span class="image"><img src="images/pic03.jpg" alt="Photo of Host 3" /></span>
 						<div class="content">
-							<h3>Host 3</h3>
+							<h2>Host 3</h2>
 							<p>Placeholder bio. A couple of sentences about who they are, the movie they'll defend to the death, and the one everyone else loves that they can't stand.</p>
 						</div>
 					</section>
@@ -81,12 +97,19 @@
 				</div>
 			</div>
 
+		<!-- Back to top -->
+			<button type="button" class="back-to-top" aria-label="Back to top">
+				<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+			</button>
+
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/menu.js"></script>
+			<script src="assets/js/back-to-top.js"></script>
 
 	</body>
 </html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="A happy ghost holding a bucket of popcorn">
+  <g transform="rotate(-5 52 52)" stroke="#1a1a2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ffffff" d="M24 80 C22 64 21 46 27 33 C33 20 44 13 54 13 C68 13 79 24 80 40 C81 54 80 67 82 80 Q78 90 72 82 Q66 92 59 82 Q52 92 45 82 Q38 92 31 82 Q27 89 24 80 Z"/>
+    <!-- popcorn puffs, piled over the rim -->
+    <circle cx="40.5" cy="62" r="6" fill="#fff4d6"/>
+    <circle cx="59.5" cy="62" r="6" fill="#fff4d6"/>
+    <circle cx="50" cy="59" r="7" fill="#fff4d6"/>
+    <!-- striped bucket -->
+    <path fill="#ffffff" d="M35 66 L65 66 L61.5 89 L38.5 89 Z"/>
+    <path fill="#ffb3c6" stroke="none" d="M42.5 68 L46.5 68 L46.2 87 L43 87 Z M53.5 68 L57.5 68 L57 87 L53.8 87 Z"/>
+    <path fill="none" d="M35 66 L65 66 L61.5 89 L38.5 89 Z"/>
+    <!-- hands hugging the bucket -->
+    <ellipse cx="35" cy="75" rx="4.5" ry="5" fill="#ffffff"/>
+    <ellipse cx="65" cy="75" rx="4.5" ry="5" fill="#ffffff"/>
+  </g>
+  <g transform="rotate(-5 52 52)" stroke-linecap="round">
+    <ellipse cx="36" cy="47" rx="5" ry="2.8" fill="#ffb3c6"/>
+    <ellipse cx="68" cy="46" rx="5" ry="2.8" fill="#ffb3c6"/>
+    <!-- delighted closed eyes -->
+    <path d="M40 41 Q44 36.5 48 41" fill="none" stroke="#1a1a2e" stroke-width="3"/>
+    <path d="M57 40.5 Q61 36 65 40.5" fill="none" stroke="#1a1a2e" stroke-width="3"/>
+    <!-- open happy mouth -->
+    <path d="M49 46 Q53 46 56 46 Q55.5 51.5 52.5 51.5 Q49.5 51.5 49 46 Z" fill="#1a1a2e" stroke="#1a1a2e" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+</svg>

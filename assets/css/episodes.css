@@ -1,0 +1,106 @@
+/* Podcast episode styles, layered on top of main.css. */
+
+.episode-meta {
+	color: #8b8ba8;
+	font-size: 0.8em;
+	letter-spacing: 0.1em;
+	margin: 0 0 0.5em 0;
+	text-transform: uppercase;
+}
+
+.feature .content .episode-meta {
+	margin-bottom: 0.5em;
+}
+
+.feature .image img {
+	object-fit: cover;
+	height: 100%;
+	width: 100%;
+}
+
+#episode-list {
+	text-align: left;
+}
+
+.episode {
+	border-top: solid 1px rgba(74, 74, 107, 0.75);
+	display: flex;
+	gap: 2em;
+	padding: 2.5em 0;
+}
+
+	.episode:first-child {
+		border-top: 0;
+		padding-top: 0;
+	}
+
+.episode-art {
+	border-radius: 4px;
+	flex: 0 0 9em;
+	height: 9em;
+	object-fit: cover;
+	width: 9em;
+}
+
+.episode-body {
+	flex: 1;
+	min-width: 0;
+}
+
+	.episode-body h3 {
+		margin-bottom: 0.5em;
+		text-align: left;
+	}
+
+	.episode-summary {
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		display: -webkit-box;
+		margin-bottom: 0.5em;
+		overflow: hidden;
+	}
+
+	.episode-body audio {
+		margin-top: 0.5em;
+		width: 100%;
+	}
+
+@media screen and (max-width: 480px) {
+
+	.episode {
+		flex-direction: column;
+		gap: 1em;
+	}
+
+	.episode-art {
+		height: auto;
+		width: 100%;
+	}
+
+}
+
+/* Ghost logo in the header circle */
+
+#header .logo {
+	align-items: center;
+	display: inline-flex;
+	justify-content: center;
+}
+
+	#header .logo img {
+		height: 78%;
+		width: 78%;
+	}
+
+/* Header button (e.g. "Back home"): stay compact and above the divider line on all sizes */
+
+#header .actions {
+	margin-top: 1.5em;
+	position: relative;
+	z-index: 1;
+}
+
+	#header .actions .button {
+		display: inline-block;
+		width: auto;
+	}
